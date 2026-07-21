@@ -1,0 +1,38 @@
+# Shelf Tracker configuration — copy to config.yaml and edit.
+# API keys go in environment variables, never in this file.
+
+store:
+  name: "Harlow Leather Co."          # your brand as shoppers would see it
+  url: "https://example.com"
+  aliases:                            # other spellings/short forms the AI might use
+    - "Harlow Leather"
+    - "Harlow"
+  products:                           # names the scorer should recognize as yours
+    - "Harlow Slim Bifold"
+    - "Harlow Commuter Tote"
+
+competitors:                          # optional; helps the scorer name winners
+  - "Bellroy"
+  - "Ridge"
+
+models:                               # pin to current cheap-but-search-capable models
+  openai: "gpt-4.1"
+  perplexity: "sonar"
+  gemini: "gemini-2.5-flash"
+  claude_scorer: "claude-haiku-4-5-20251001"
+  claude_reporter: "claude-sonnet-5"
+
+audit:
+  platforms: ["chatgpt", "perplexity", "gemini"]
+  delay_seconds: 2                    # pause between calls; be a polite client
+  max_retries: 3
+
+site_checks:
+  product_urls:                       # a few representative product pages
+    - "https://example.com/products/slim-bifold"
+  kingmakers:                         # from Stage 3a — URLs to grep for your brand
+    - "https://example-reviews.com/best-slim-wallets"
+
+report:
+  output_dir: "reports"
+  results_dir: "results"
