@@ -1,5 +1,7 @@
 # Shelf Tracker — the automated companion to the AI Shelf Playbook
 
+[Read the AI Shelf Playbook](ai-shelf-playbook.md)
+
 The manual playbook stays the front door: anyone can run it with a spreadsheet.
 This framework is the back office — it automates the repetitive stages via
 official APIs so the weekly loop shrinks from ~90 minutes to reading one report.
